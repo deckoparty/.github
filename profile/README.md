@@ -1,74 +1,37 @@
-<div align="center">
+# 덱코 유니버스
 
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/design/icon-1024.png" width="112" alt="">
+발표 자료를 만드는 **덱코**, 에이전트에게 일을 맡기는 **또르**, 내 섬에서 노는 **덱코랜드**. 덱코파티가 만드는 앱들을 한곳에서 만나요.
 
-# Decko (덱코)
+[덱코파티 웹사이트](https://decko.party/)
 
-**AI 에이전트와 함께 만드는 발표 자료**
+## 덱코 · Decko
 
-[내려받기](https://decko.party/) &nbsp;·&nbsp; [사용 설명서](https://github.com/deckoparty/decko/blob/main/docs/guide.md) &nbsp;·&nbsp; [업데이트 내역](https://github.com/deckoparty/decko/blob/main/CHANGELOG.md)
+**macOS (Apple Silicon) · Windows**
 
-<br>
+발표 초안은 대화로 만들고, 바꾸고 싶은 곳은 화면에서 짚어요. 지난 버전을 비교할 수 있고, 완성한 자료는 PowerPoint에서 이어서 편집할 수 있어요.
 
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/app.webp" width="100%" alt="Decko 편집 화면. 왼쪽에 슬라이드 목록과 검토 진행 띠, 가운데에 차트 슬라이드, 오른쪽에 에이전트와 나눈 대화가 있다">
+[앱 내려받기](https://github.com/deckoparty/decko/releases/latest) · [저장소](https://github.com/deckoparty/decko)
 
-</div>
+<img src="https://raw.githubusercontent.com/deckoparty/.github/main/profile/media/decko.webp" width="720" alt="왼쪽에 슬라이드 목록, 가운데에 차트 슬라이드, 오른쪽에 수정 대화가 있는 덱코 편집기">
 
-<br>
+## 또르 · Toru
 
-## 주제에서 덱까지
+**Windows 앱 개발 중**
 
-주제를 적으면 에이전트가 표지부터 차트와 표까지 구성해요.
+대화 하나에서 여러 프로젝트를 나눠 맡기고, 옆의 작업 화면에서 코드가 바뀌거나 웹이 만들어지는 과정을 봐요.
 
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/make.webp" width="100%" alt="처음 화면에 주제를 쓰고 시작을 누르면 에이전트가 표지부터 차트 · 표 슬라이드까지 일곱 장을 만든다">
+[개발 화면과 소스 보기](https://github.com/deckoparty/toru)
 
-## 짚어서 수정
+<img src="https://raw.githubusercontent.com/deckoparty/.github/main/profile/media/toru.webp" width="720" alt="예시 웹 페이지의 미리보기와 작업 대화를 나란히 보여 주는 또르 개발 빌드 화면">
 
-펜으로 동그라미를 치고 한마디 남기면, 그 부분만 다시 그려요.
+<sub>개발 빌드 · 예시 프로젝트</sub>
 
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/pin.webp" width="100%" alt="슬라이드의 나무 그림을 펜으로 동그라미 치고 의견을 적자 에이전트가 그 자리만 작은 숲 그림으로 바꾼다">
+## 덱코랜드 · Deckoland
 
-## 움직이는 슬라이드
+**웹에서 플레이 가능**
 
-3D 장면과 인터랙티브 차트도 슬라이드 한 장에 담겨요.
+내 섬에서 농사를 짓고, 집과 마을을 꾸며요. 친구와는 미니게임을 하거나 배를 타고 모험에 나설 수 있어요.
 
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/live.webp" width="100%" alt="회색 도시 블록 위로 나무가 하나씩 자라며 숲이 1000곳까지 늘어나는 3D 장면이 천천히 돈다">
+[웹에서 플레이](https://land.decko.party/) · [게임 소개](https://github.com/deckoparty/deckoland-showcase)
 
-## PowerPoint 호환
-
-내보낸 PPTX는 글상자, 도형, 표 하나하나를 PowerPoint에서 바로 고칠 수 있어요.
-
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/pptx.webp" width="100%" alt="왼쪽은 Decko 에서 만든 차트 슬라이드, 오른쪽은 내보낸 PPTX 를 PowerPoint 가 그린 모습. 오른쪽의 점선 29개가 각각 따로 편집되는 글상자와 도형이다">
-
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/export.svg" width="100%" alt="덱 하나를 PowerPoint(.pptx), PDF(.pdf), HTML(.html) 세 형식으로 낸다">
-
-## 함께 검토
-
-링크 하나로 팀원을 초대하고, 슬라이드마다 검토 상태를 관리해요.
-
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/review.webp" width="100%" alt="슬라이드 목록 위의 검토 진행 띠에 확정 2/8, 검토 요청 2 가 보이고, 공유 창에서 초대 방식을 고른다">
-
-## 버전 비교
-
-지난 버전과 나란히 비교하고, 필요한 슬라이드만 되돌려요.
-
-<img src="https://raw.githubusercontent.com/deckoparty/decko/main/docs/assets/compare.webp" width="100%" alt="비교 막대를 좌우로 끌면 처음 만든 빨간 막대 차트와 지금의 초록 막대 차트가 겹쳐 보인다">
-
-<br>
-
-## 시작하기
-
-1. [다운로드 페이지](https://decko.party/)에서 내려받아 설치해요. 지난 버전은 [릴리스](https://github.com/deckoparty/decko/releases)에 있어요.
-2. 주제를 적거나 자료 파일을 끌어 놓아요.
-3. <kbd>Ctrl</kbd>+<kbd>E</kbd>로 내보내요.
-
-Windows 10 · 11, [Claude Code](https://claude.com/claude-code), [Git](https://git-scm.com)이 필요해요. 에이전트는 [Codex CLI](https://developers.openai.com/codex/cli)나 [Gemini CLI](https://github.com/google-gemini/gemini-cli)로 바꿀 수 있어요.
-
-> [!NOTE]
-> ClaudePPT의 새 이름이에요. 업데이트하면 덱과 설정이 그대로 옮겨져요.
-
-## 더 알아보기
-
-[사용 설명서](https://github.com/deckoparty/decko/blob/main/docs/guide.md) · [버전과 브랜치](https://github.com/deckoparty/decko/blob/main/docs/history.md) · [PPTX 내보내기](https://github.com/deckoparty/decko/blob/main/docs/pptx.md) · [움직이는 슬라이드](https://github.com/deckoparty/decko/blob/main/docs/web.md) · [공유](https://github.com/deckoparty/decko/blob/main/docs/sharing.md) · [터미널에서 쓰기](https://github.com/deckoparty/decko/blob/main/docs/claude-code.md) · [추가 기능](https://github.com/deckoparty/decko/blob/main/docs/extensions.md)
-
-버그와 제안은 [이슈](https://github.com/deckoparty/decko/issues)로 알려 주세요. 기여 방법은 [CONTRIBUTING.md](https://github.com/deckoparty/decko/blob/main/CONTRIBUTING.md), 보안 문제는 [SECURITY.md](https://github.com/deckoparty/decko/blob/main/SECURITY.md)에 있어요. [MIT 라이선스](https://github.com/deckoparty/decko/blob/main/LICENSE)
+<img src="https://raw.githubusercontent.com/deckoparty/.github/main/profile/media/deckoland.webp" width="720" alt="초록 마을의 물가를 걷는 빨간 덱코와 주변의 상점, 집이 보이는 게임 화면">
