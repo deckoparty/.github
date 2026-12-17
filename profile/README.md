@@ -22,9 +22,7 @@
 
 [개발 화면과 소스 보기](https://github.com/deckoparty/toru)
 
-<img src="https://raw.githubusercontent.com/deckoparty/.github/main/profile/media/toru.webp" width="720" alt="예시 웹 페이지의 미리보기와 작업 대화를 나란히 보여 주는 또르 개발 빌드 화면">
-
-<sub>개발 빌드 · 예시 프로젝트</sub>
+<img src="https://raw.githubusercontent.com/deckoparty/.github/main/profile/media/toru-workspace.webp" width="720" alt="산책 경로 코드와 작업 대화를 나란히 보여 주는 또르 작업 화면">
 
 ## 덱코랜드 · Deckoland
 
